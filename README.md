@@ -18,7 +18,7 @@ These papers read that chain through DPIT (Dimensional Perception–Inference Th
 | # | Paper | DOI | Folder |
 |---|---|---|---|
 | 1 | **Reading the Rank**: a human-checkable account of the reduction in OpenAI's proof of the BSD rank inequality | [10.5281/zenodo.25731856](https://doi.org/10.5281/zenodo.25731856) · [alphaXiv](https://www.alphaxiv.org/abs/2612.bsd-rank-proof-human-checkable) | [`papers/1_reading-the-rank`](papers/1_reading-the-rank) |
-| 2 | **One Log Unit**: log factors as marks of a marginal dimension, from SAT to Birch–Swinnerton-Dyer | [10.5281/zenodo.25735125](https://doi.org/10.5281/zenodo.25735125) | [`papers/2_one-log-unit`](papers/2_one-log-unit) |
+| 2 | **One Log Unit**: log factors as marks of a marginal dimension, from SAT to Birch–Swinnerton-Dyer | [10.5281/zenodo.25735125](https://doi.org/10.5281/zenodo.25735125) · [alphaXiv](https://www.alphaxiv.org/abs/2612.log-factors-marginal-dimension-sat-bsd) | [`papers/2_one-log-unit`](papers/2_one-log-unit) |
 | 3 | **DPIT and the First Domino**: one tensor theorem beneath OpenAI's claims on two Millennium Prize Problems | [10.5281/zenodo.25736960](https://doi.org/10.5281/zenodo.25736960) · [alphaXiv](https://www.alphaxiv.org/abs/2612.dpit-tensor-theorem-riemann-bsd) | [`papers/3_first-domino`](papers/3_first-domino) |
 
 Each folder holds the PDF, the Markdown source, the HTML and the build script.
