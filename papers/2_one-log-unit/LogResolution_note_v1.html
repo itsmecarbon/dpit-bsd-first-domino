@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>One Log Unit (DPIT preprint v1)</title><style>
+@page { size: A4; margin: 20mm 19mm 20mm 19mm;
+  @bottom-center { content: counter(page); font: 8.5pt 'Segoe UI', sans-serif; color: #8a929c; }
+  @top-right { content: "One Log Unit · DPIT preprint v1"; font: 7.5pt 'Segoe UI', sans-serif; color: #a3aab3; } }
+@page :first { @top-right { content: none; } }
+:root { --ink:#1f2328; --ink2:#5b6470; --accent:#1757ac; --rule:#d9dde2; --tint:#f3f6fa; }
+html { font-family: 'Cambria', 'Georgia', serif; font-size: 10.4pt; line-height: 1.5; color: var(--ink); }
+body { margin: 0; hyphens: auto; text-align: justify; text-rendering: optimizeLegibility; }
+h1, h2, h3, .kicker, .subtitle, .author, figcaption, th { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; text-align: left; }
+.titleblock { text-align: center; margin: 6mm 0 7mm; padding-bottom: 6mm; border-bottom: 1.5px solid var(--ink); }
+.kicker { font-size: 7.8pt; letter-spacing: .14em; text-transform: uppercase; color: #b4501c; margin: 0 0 4mm; text-align: center; }
+h1 { font-size: 25pt; line-height: 1.12; font-weight: 600; letter-spacing: -.01em; margin: 0 0 3mm; text-align: center; }
+.subtitle { font-size: 11.5pt; color: var(--ink2); font-weight: 400; line-height: 1.4; margin: 0 auto 4mm; max-width: 150mm; text-align: center; }
+.author { font-size: 9.5pt; color: var(--ink); margin: 0; text-align: center; }
+h2 { font-size: 13.5pt; font-weight: 600; color: var(--ink); margin: 7mm 0 2.5mm; padding-top: 2mm; border-top: 1px solid var(--rule); break-after: avoid; }
+h3 { font-size: 10.8pt; font-weight: 600; color: var(--accent); margin: 5mm 0 1.5mm; break-after: avoid; }
+p { margin: 0 0 2.4mm; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 2.6mm; padding-left: 5.5mm; } li { margin: 0 0 .9mm; }
+li > ul { margin-top: .8mm; }
+strong { font-weight: 700; }
+code { font-family: 'Cascadia Mono', Consolas, monospace; font-size: 8.6pt; background: #eef1f4; padding: 0 1.2mm; border-radius: 2px; }
+.abstract { background: var(--tint); border-left: 3px solid var(--accent); padding: 3.5mm 5mm 2mm; margin: 0 0 4mm; font-size: 9.6pt; line-height: 1.45; }
+.claims { margin: 0 0 4mm; font-size: 9.6pt; } .claims table { margin-top: 2mm; }
+.eq { font-family: 'Cambria Math', 'Cambria', serif; font-size: 11.6pt; text-align: center; margin: 3mm 0 3.5mm; padding: 2.5mm; background: var(--tint); border-radius: 3px; }
+table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 8.5pt; line-height: 1.35; text-align: left; } tr { break-inside: avoid; } thead { display: table-header-group; }
+thead th { background: #e8edf3; color: var(--ink); font-weight: 600; font-size: 8.1pt; padding: 1.6mm 2mm; border-bottom: 1.2px solid #9aa4b0; vertical-align: bottom; }
+td { padding: 1.4mm 2mm; border-bottom: .6px solid var(--rule); vertical-align: top; }
+tbody tr:nth-child(even) td { background: #fafbfc; }
+figure { margin: 4mm 0 5mm; break-inside: avoid; }
+figure img { width: 92%; display: block; margin: 0 auto; }
+figcaption { font-size: 8.4pt; line-height: 1.4; color: var(--ink2); margin-top: 1.5mm; padding-top: 1.5mm; border-top: .6px solid var(--rule); }
+figcaption b { color: var(--ink); }
+hr { border: 0; border-top: 1.5px solid var(--ink); margin: 7mm 0 2mm; }
+.refs ol { font-size: 8.5pt; line-height: 1.4; padding-left: 6mm; } .refs li { margin-bottom: .5mm; text-align: left; }
+</style></head><body><div class="titleblock">
+<p class="kicker">DPIT (Dimensional Perception–Inference Theory) · Preprint v1 · 29 December 2026</p>
+<h1>One Log Unit: Log Factors as Marks of a Marginal Dimension, from SAT to Birch–Swinnerton-Dyer</h1>
+<p class="subtitle">A cross-field reading of why one logarithmic factor keeps deciding problems in complexity, combinatorial geometry and number theory, with a dated list of predictions</p>
+<p class="author">Ajay Andrews · Independent researcher, India · ajayandrews@carbonailabs.in</p>
+</div>
+<div class="abstract">
+<p><strong>Abstract.</strong> In 2026, a series of results fell one after another in fields that seldom meet. They include the disproof of Erdős's unit-distance conjecture (May), the refutation of the Exponential Time Hypothesis (October), a Euclidean geometry of tensors (November) and claims on the Birch and Swinnerton-Dyer conjecture (December). In several of them, and in the author's own SAT and BSD notes, the deciding quantity is a single logarithmic factor. We give one reading of this in the language of DPIT. A count that grows like N<sup>d</sup> has entropy d·log N, so a dimension is a ratio of two entropies and the logarithm is the unit it is read in. We propose the <strong>log-resolution principle</strong>: a log factor in a sharp bound marks a <em>marginal dimension</em>, a border between two integer exponents. An integer (a dimension, a rank, an order) can be read only when the error is below one log unit, so control of that one log unit decides the problem. Each ingredient is known inside its own field: log corrections at the upper critical dimension in statistical physics, rank from local data in number theory, and "shaving logs" in fine-grained complexity. We found no statement joining them. The principle is a reading, not a theorem. It is made testable by three dated predictions about where the next results should land.</p>
+</div>
+<h2>1. The unit of reading</h2>
+<p>DPIT reads a hidden dimension from inside, through the exponent of a growth rate (§T1 of [D]). If a count grows like N(x) ≍ x<sup>d</sup>, then</p>
+<div class="eq">d = log N(x) / log x + o(1).</div>
+
+<p>log N is the Boltzmann entropy of the counted set, so a dimension is a ratio of two entropies. This much is classical: box-counting and Kolmogorov's entropy dimension use the same ratio [F]. What follows is about the error. To read an <em>integer</em> d, the error in log N must be smaller than one unit of log x. A correction of size c·log x moves the reading by c. A correction of size o(log x) leaves the integer fixed. A logarithm is therefore the exact resolution at which integer readings become possible or impossible.</p>
+<h2>2. The principle</h2>
+<p><strong>Log-resolution principle (proposed).</strong> A log factor in a sharp bound marks a marginal dimension: the problem sits on the border between two integer exponents. Results that gain or lose that one log unit decide which side of the border the problem is on.</p>
+<p>The textbook case is the random walk. A simple random walk returns to its start about (1/π)·log n times in n steps in dimension 2, the border between recurrence (d ≤ 1, a power of n) and transience (d ≥ 3, a constant) [Pó]. In statistical physics, multiplicative log corrections appear at the upper critical dimension, where two fixed points merge. The theory there constrains their form but does not predict when they appear [KJJ].</p>
+<h2>3. Cases</h2>
+<table>
+<thead>
+<tr>
+<th>Result</th>
+<th>Sharp form</th>
+<th>What is read</th>
+<th>The log unit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Random walk, d = 2 [Pó]</td>
+<td>returns ~ (1/π) log n</td>
+<td>recurrence vs transience</td>
+<td>log n at the marginal dimension</td>
+</tr>
+<tr>
+<td>SAT, growth dimension d [A1]</td>
+<td>2<sup>Θ(n<sup>1−1/d</sup> log n)</sup> for resolution</td>
+<td>d, through the boundary n<sup>1−1/d</sup></td>
+<td>log n: the entropy of one boundary site</td>
+</tr>
+<tr>
+<td>ETH refutation [O4]</td>
+<td>k-SAT counted in 2<sup>n/(log n)<sup>1/2+o(1)</sup></sup></td>
+<td>the ETH border (exponent n vs o(n))</td>
+<td>half a log unit</td>
+</tr>
+<tr>
+<td>Erdős unit distances [O5, ABx]</td>
+<td>grid n<sup>1+c/log log n</sup>; new n<sup>1+δ</sup></td>
+<td>the exponent 1 vs 1+δ</td>
+<td>a log log correction overturned</td>
+</tr>
+<tr>
+<td>Tensor prices [O6]</td>
+<td>price of a shared label = W(S)·log<sub>2</sub> q</td>
+<td>a Euclidean width</td>
+<td>log<sub>2</sub> q: the entropy of one label</td>
+</tr>
+<tr>
+<td>BSD, Goldfeld's form [G, A2]</td>
+<td>Σ<sub>p≤x</sub>(log N<sub>p</sub> − log p) = r·log log x + log C + o(1)</td>
+<td>the rank r</td>
+<td>log log x; one more log x saved in ψ<sub>E</sub> reads r at every scale</td>
+</tr>
+</tbody>
+</table>
+<p>In number theory, criteria that read the rank from local data carry losses of size x(log log x)<sup>2</sup> [KM, C, KiM]. In fine-grained complexity, shaving further log factors from problems such as LCS is known to require new circuit lower bounds [ABHS].</p>
+<h2>4. Predictions (dated 29 December 2026)</h2>
+<p>The principle predicts that cross-field results will keep landing on gaps that are exactly a log factor at a marginal exponent. Three such gaps, fixed now:</p>
+<ol>
+<li><strong>Erdős distinct distances.</strong> Guth and Katz prove at least c·n/log n distinct distances [GK]; the square grid gives c·n/√log n. The gap is (log n)<sup>1/2</sup>, the same half log unit as the ETH refutation.</li>
+<li><strong>Longest common subsequence and edit distance.</strong> The best algorithms run in O(n<sup>2</sup>/log<sup>2</sup> n) [MP]; going further meets a circuit barrier [ABHS].</li>
+<li><strong>Rank from local data.</strong> Removing the (log log x)<sup>2</sup> loss in the criteria of [KM, C, KiM].</li>
+</ol>
+<p><strong>Failure condition.</strong> If results keep landing elsewhere while these three gaps stay where they are, the predictive part fails. A single resolution says nothing either way.</p>
+<h2>5. What is and is not claimed</h2>
+<p>Claimed: the reading of §1, the principle of §2 as a proposal, the cross-field table and the predictions of §4. None of the results in §3 is ours except [A1] and [A2]. No new theorem is claimed. A literature check of four web searches on 29 December 2026 found each ingredient inside its own field and no statement joining them. It was not exhaustive. A sealed blind test by the author [A3] found that DPIT's "integer through exponent" signature marks the end of the 2026 chain (BSD), not its root. The log-resolution reading was formed after that test and is untested.</p>
+<p><strong>Use of AI tools.</strong> An AI model (Claude, Anthropic) was used under the author's direction for the literature searches, the checks and the drafting. The author is responsible for the content.</p>
+<div class="refs">
+<h2>References</h2>
+<ol>
+<li>[A1] A. Andrews, SAT growth dimension notes, Zenodo 10.5281/zenodo.25014182 (concept), December 2026.</li>
+<li>[A2] A. Andrews, Reading the Rank, Zenodo 10.5281/zenodo.25731856, 29 December 2026.</li>
+<li>[A3] A. Andrews, sealed domino test and timeline, OpenTimestamped record, 29 December 2026 (available on request).</li>
+<li>[ABHS] A. Abboud, K. Bringmann, D. Hermelin, D. Shabtay, Tighter connections between Formula-SAT and shaving logs, ICALP 2018.</li>
+<li>[ABx] N. Alon, T. Bloom et al., on the unit-distance construction, arXiv:2605.20695 (2026).</li>
+<li>[C] K. Conrad, Partial Euler products on the critical line, Canad. J. Math. 57 (2005).</li>
+<li>[D] A. Andrews, Reading a Hidden Dimension from Inside (DPIT), Zenodo 10.5281/zenodo.25013942, December 2026.</li>
+<li>[F] K. Falconer, Fractal Geometry, Wiley; box-counting and entropy dimension.</li>
+<li>[G] D. Goldfeld, Sur les produits partiels eulériens attachés aux courbes elliptiques, C. R. Acad. Sci. Paris 294 (1982).</li>
+<li>[GK] L. Guth, N. H. Katz, On the Erdős distinct distances problem in the plane, Ann. of Math. 181 (2015).</li>
+<li>[KiM] S. Kim, M. R. Murty, arXiv:2105.10805.</li>
+<li>[KJJ] R. Kenna, D. A. Johnston, W. Janke, Scaling relations for logarithmic corrections, Phys. Rev. Lett. 96 (2006) 115701.</li>
+<li>[KM] W. Kuo, M. R. Murty, On a conjecture of Birch and Swinnerton-Dyer, Canad. J. Math. 57 (2005).</li>
+<li>[MP] W. J. Masek, M. S. Paterson, A faster algorithm computing string edit distances, J. Comput. System Sci. 20 (1980).</li>
+<li>[O4] OpenAI, openai/math, family 378 (Exponential Time Hypothesis), October 2026.</li>
+<li>[O5] OpenAI, Model disproves discrete geometry conjecture, 20 May 2026.</li>
+<li>[O6] OpenAI, Euclidean geometry in the asymptotic spectrum of tensors, 24 November 2026.</li>
+<li>[Pó] G. Pólya, Über eine Aufgabe der Wahrscheinlichkeitsrechnung betreffend die Irrfahrt im Straßennetz, Math. Ann. 84 (1921).</li>
+</ol>
+</div></body></html>

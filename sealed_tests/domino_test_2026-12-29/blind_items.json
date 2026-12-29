@@ -1,0 +1,162 @@
+[
+ {
+  "id": "X01",
+  "text": "Single-fold Diophantine representations and undecidability under an at-most-one-solution promise. Every recursively enumerable set of tuples of natural numbers has a Diophantine representation with exactly one auxiliary solution for each member and none for nonmembers. This proves the single-fold conjecture and hence the finite-fold conjecture. Diophantine solvability over the nonnegative integers remains undecidable even with an at-most-one-solution promise. )"
+ },
+ {
+  "id": "X02",
+  "text": "Zilber–Pink in abelian varieties and the Siegel threefold. Proves the abelian Zilber–Pink conjecture over \\overline{\\mathbb Q}: every irreducible subvariety has finitely many maximal atypical subvarieties relative to its smallest containing torsion coset. It also proves the full curve case in the Siegel threefold \\mathcal A_2 for Hodge-generic curves defined over \\overline{\\mathbb Q}, without boundary or reduction assumptions."
+ },
+ {
+  "id": "X03",
+  "text": "Beal’s conjecture and powerful progressions. Proves Beal’s conjecture. If x^i+y^j=z^k in positive integers with i,j,k\\ge 3, then the three bases have a common prime divisor. Equal exponents give Fermat’s Last Theorem. The papers also solve the positive Nagell–Ljunggren equation and the signed rational Catalan equation. A positive integer is powerful if every prime divisor occurs at least twice. The Erdős–Mollin–Walsh conjecture follows from the stronger result that no three powerful integers form an arithmetic progression of step one or two. The proofs use height inequalities from [method]. )"
+ },
+ {
+  "id": "X04",
+  "text": "Virasoro constraints for complete intersections and projective-bundle towers. Proves the full ordinary unreduced descendant Virasoro conjecture for smooth complete intersections in complex projective space, in every genus and curve class with arbitrary cohomology insertions. The constraints also pass from any smooth projective complex base satisfying them to the projectivization of every algebraic vector bundle of rank at least two, and hence to projective-bundle towers."
+ },
+ {
+  "id": "X05",
+  "text": "Disproof of the Exponential Time Hypothesis. For every fixed k\\ge2, a deterministic algorithm counts the satisfying assignments of a k-CNF with n variables and m clauses in time (n+m)^{O_k(1)}2^{n/(\\log n)^{1/2+o(1)}}. This yields superlinear circuit lower bounds for a language in \\mathsf{E}^{\\mathsf{NP}} on infinitely many input lengths. )"
+ },
+ {
+  "id": "X06",
+  "text": "The Lane–Emden and Hénon–Lane–Emden conjectures. Resolves the subcritical Lane–Emden conjecture and its weighted Hénon extension. For n ≥ 2, p,q\\gt 0 and real A, B, the system -\\Delta u=|x|^A v^p, -\\Delta v=|x|^B u^q has no positive entire solution when (n+A)/(p+1)+(n+B)/(q+1)\\gt n-2, with solutions continuous at the origin and classical elsewhere. No symmetry or growth assumption is needed. Known radial existence gives the exact existence criterion for n ≥ 3 and A,B\\gt -2. )"
+ },
+ {
+  "id": "X07",
+  "text": "The sharp exponential scale of edit-distance distortion. Determines the least distortion of embedding edit distance on words of length at most d into real ℓ1: it is \\exp(\\Theta(\\sqrt{\\log d\\,\\log\\log d})). Insertions, deletions and substitutions have unit cost. The constants are uniform over all finite alphabets with at least two symbols, even when the alphabet grows with d; binary words already force the lower bound. )"
+ },
+ {
+  "id": "X08",
+  "text": "Parity is not in QAC0. Resolves Moore's parity conjecture in the measured-output model: constant-depth quantum circuits with arbitrary one-qubit gates, unbounded-arity Toffoli gates and polynomially many total qubits cannot compute parity with any fixed positive worst-case advantage. Ancillas start in zero, one output qubit is measured, and all other registers may be discarded. Xu–Li's reductions give the same bounded-error obstruction for strict majority. )"
+ },
+ {
+  "id": "X09",
+  "text": "A ZFC counterexample to Naimark's problem. Gives an alternative to [Tanaka's ZFC construction](https://arxiv.org/abs/2609.26930v1) of a unital infinite-dimensional simple complex C∗-algebra with a faithful tracial state and exactly one nonzero irreducible representation up to unitary equivalence. Thus the unrestricted compact-operator characterization fails without additional set-theoretic assumptions; the counterexample is nonseparable. )"
+ },
+ {
+  "id": "X10",
+  "text": "The Courtade–Kumar and Hellinger conjectures. Proves the Courtade–Kumar conjecture: among Boolean functions of independent uniform bits, a single coordinate retains the most mutual information after independent bit-flip noise. A stronger theorem treats randomized binary summaries at fixed initial information. The Hellinger conjecture is also proved for every Boolean output bias and noise correlation. )"
+ },
+ {
+  "id": "X11",
+  "text": "[method] and its applications to complexity and combinatorics. [method] yield strict separations of the arithmetic hierarchy, circuit lower bounds for Hamiltonian cycle over every field and for the permanent outside characteristic two, and an exponential bound for sunflower-free families with a fixed number of petals. The square matrix multiplication exponent is 9/4 over every field. The logarithmic exponent of finite abelian Fourier transforms is 1/2. Integer multiplication on tapes takes n(1+\\log n)^{1/2+o(1)} time on one fixed machine, and variable-count Weak ETH gives the matching logarithmic exponent. )"
+ },
+ {
+  "id": "X12",
+  "text": "The isoperimetric profile of the cubic three-torus. Determines the isoperimetric profile of the unit cubic flat three-torus and classifies every finite-perimeter minimizer: balls, circular tubes around shortest closed geodesics, coordinate slabs, and their complements. The transition volumes are 4\\pi/81 and 1/\\pi, with exactly the adjacent two types minimizing at each transition. )"
+ },
+ {
+  "id": "X13",
+  "text": "A hyperbolic group without a geometric CAT(0) action. Answers negatively whether every word-hyperbolic group is a CAT(0) group. Constructs one with a finite classifying space but no proper cocompact isometric action on any proper complete \\mathop{\\mathrm{CAT}}\\nolimits (0) space, in any dimension. )"
+ },
+ {
+  "id": "X14",
+  "text": "Hyperbolicity cones without semidefinite lifts. Disproves the Projected Lax conjecture: some hyperbolicity cones are not spectrahedral shadows. The examples admit no exact finite affine semidefinite lift, regardless of the number of auxiliary variables or the real coefficients used. This also disproves the generalized Lax conjecture that every hyperbolicity cone is spectrahedral. )"
+ },
+ {
+  "id": "X15",
+  "text": "The Kirchberg–Rørdam character criterion and infinite tensor-power Jiang–Su stability. A nonzero unital separable complex C∗-algebra is Jiang–Su stable exactly when its norm central-sequence algebra has no characters, for every free ultrafilter. This answers the Kirchberg–Rørdam character question. Also, the infinite minimal tensor power of every such algebra without characters is Jiang–Su stable, answering the Dadarlat–Toms question. )"
+ },
+ {
+  "id": "X16",
+  "text": "Counterexamples to finite generation at chromatic height two. Refutes the Hahn–Wilson conjecture at chromatic height two. For every sufficiently large prime p, constructs a connective p-complete spectrum of exact fp-type two that cannot be built from completed \\mathrm{BP}\\langle2\\rangle by finitely many sums, shifts, cones and retracts. The examples nevertheless satisfy the finite and telescopic localization comparisons."
+ },
+ {
+  "id": "X17",
+  "text": "The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields. For every abelian variety A over a number field K, the Taylor series of L(A/K,s) at 1 begins in degree \\mathrm{rank}\\,A(K) with the coefficient predicted by Birch and Swinnerton-Dyer. Periods, heights and the integral Selmer complex define a volume in [method]. Comparison with the Euler product gives the coefficient’s absolute value. Cancellation in sums of Frobenius traces keeps L positive for real s>1. )"
+ },
+ {
+  "id": "X18",
+  "text": "The Gaussian propeller conjecture in every dimension. Proves that the sum of squared Gaussian first moments of any finite measurable partition is at most 9/(8\\pi). In dimension at least two, three planar sectors of angle 2\\pi/3, extended orthogonally, attain the bound. Combined with the separate Unique Games theorem, this proves NP-hardness of improving the loss factor (8\\pi/9)(1-1/k) for identity-target kernel clustering with fixed k ≥ 3 on rational centered positive semidefinite inputs. )"
+ },
+ {
+  "id": "X19",
+  "text": "Uniformly bounded components of Gaussian-prime graphs. Proves the Gaussian moat conjecture: no infinite walk through distinct Gaussian primes can have uniformly bounded steps. More strongly, for every distance bound D, the graph joining Gaussian primes at distance at most D has uniformly bounded finite component sizes, depending only on D, including primes on the coordinate axes. )"
+ },
+ {
+  "id": "X20",
+  "text": "Nagata’s conjecture and maximal Seshadri constants. Proves Nagata's strict inequality \\sum_i m_i\\lt d\\sqrt r for every nonzero effective plane curve of degree d through r ≥ 10 very general complex points, with arbitrary multiplicities mi. It also proves maximal multipoint Seshadri constants (L^n/r)^{1/n} for every smooth polarized projective variety of dimension n ≥ 2 and all sufficiently large r: at very general points over ℂ, and at the geometric generic tuple over any algebraically closed field of positive characteristic. )"
+ },
+ {
+  "id": "X21",
+  "text": "Yau’s nodal bounds: surfaces and higher dimensions. Proves the sharp C\\sqrt\\lambda upper bound for nodal length on every fixed smooth closed surface, completing Yau's conjecture there. The upper bound fails for fixed smooth metrics in dimensions three and four, including metrics on S3 arbitrarily close to round. In dimension five, nodal measure can grow faster than \\lambda^{1/2+\\varepsilon_0} for some fixed \\varepsilon_0\\gt 0, ruling out even arbitrarily small power losses. )"
+ },
+ {
+  "id": "X22",
+  "text": "The sharp simplex conjecture for isotropic constants. Proves that simplices uniquely maximize the isotropic constant among convex bodies in every dimension, resolving the strong isotropic constant conjecture. Also establishes the sharp entropy lower bound for log-concave probability densities, with equality precisely for invertible affine images of products of one-sided exponential laws."
+ },
+ {
+  "id": "X23",
+  "text": "A counterexample to the small Cohen–Macaulay module conjecture. Constructs a three-dimensional complete Noetherian normal local domain over ℂ with no nonzero finitely generated maximal Cohen–Macaulay module. A three-dimensional local domain essentially of finite type over ℂ has the same property, disproving the domain form of the small Cohen–Macaulay module conjecture. )"
+ },
+ {
+  "id": "X24",
+  "text": "Exotic four-spheres and the smooth Poincaré conjecture. The smooth four-dimensional Poincaré conjecture is false. Khovanov homology detects exotic four-spheres that require both one- and three-handles in every handle decomposition. It also detects a smoothly knotted two-sphere in standard S^4 with infinite cyclic knot group. Nonabelian monopole degrees give infinitely many pairwise nondiffeomorphic smoothings of S^4 with Yamabe invariant at most -8\\sqrt{2}\\,\\pi. One has invariant exactly -8\\sqrt{2}\\,\\pi, attained by no conformal class. This sphere generates a free cyclic submonoid of the connected-sum monoid of oriented smooth homotopy four-spheres. The full monoid is not finitely generated. In one infinite family, sums with no index in common are nondiffeomorphic unless both are empty, even when repetitions are allowed and orientations are forgotten. )"
+ },
+ {
+  "id": "X25",
+  "text": "The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups. For every elliptic curve over ℚ, the rank of the group of rational points equals the order of vanishing of its L-function at 1. This resolves the Birch and Swinnerton-Dyer conjecture in its Millennium Prize formulation. The Riemann hypothesis holds for these curves and all their symmetric powers."
+ },
+ {
+  "id": "X26",
+  "text": "Cycle–clique Ramsey numbers. Proves the Erdős–Faudree–Rousseau–Schelp conjecture: R(C_m,K_n)=(m-1)(n-1)+1 for every m\\ge n\\ge3, except R(C_3,K_3)=6. This is the exact threshold forcing a red m-cycle or a blue n-clique in every red–blue coloring of a complete graph. )"
+ },
+ {
+  "id": "X27",
+  "text": "Perceptron free energies and microscopic jamming exponents. Determines finite-temperature variational free energies for Gaussian Ising perceptrons with bounded Borel log-potentials and Gaussian spherical perceptrons with bounded continuous potentials, at every positive pattern density. A spherical extension treats bi-orthogonally invariant disorder with compact limiting singular-value distributions and no outliers. At margin −1, the quadratic-penalty spherical model has a sharp feasibility threshold and limiting gap and force laws, with system size, zero temperature, and critical density taken in that order. )"
+ },
+ {
+  "id": "X28",
+  "text": "Weak mixing of triangular billiards with an irrational angle. Proves that the billiard flow in every nondegenerate Euclidean triangle with at least one angle irrational relative to π is weakly mixing for normalized area times uniform direction. This strengthens ergodicity on the entire irrational-angle class, with no genericity or Diophantine restrictions. )"
+ },
+ {
+  "id": "X29",
+  "text": "The extended Riemann hypothesis for Dedekind zeta functions. Proves the Riemann hypothesis and extends it to every number field. Every zero of a Dedekind zeta function in the strip 0 &lt; Re s &lt; 1 has real part 1/2. The same holds for Dirichlet L-functions and for finite-order Hecke L-functions over any number field. )"
+ },
+ {
+  "id": "X30",
+  "text": "The Kadison–Ringrose cohomology conjecture. Proves that every bounded Hochschild cocycle of degree at least two on a complex von Neumann algebra, with coefficients in the algebra itself, has a bounded primitive. Equivalently, all higher bounded Hochschild cohomology groups vanish, resolving the Kadison–Ringrose conjecture. )"
+ },
+ {
+  "id": "X31",
+  "text": "Strongly polynomial-time linear programming. A deterministic algorithm solves linear programs with arbitrary real coefficients in a number of steps polynomial in the numbers of variables and constraints, answering Smale’s ninth problem. Bounded simple rational polytopes can have graph diameter superpolynomial in their facet count, refuting the polynomial Hirsch conjecture. For any prescribed subpolynomial bound on face dimension, the examples can be chosen so that even moves across such faces require superpolynomially many steps. )"
+ },
+ {
+  "id": "X32",
+  "text": "The metric Blaschke conjecture. Proves the metric Blaschke conjecture: every closed connected Riemannian manifold of positive dimension whose injectivity radius equals its diameter is, up to scaling, a standard compact rank-one symmetric space."
+ },
+ {
+  "id": "X33",
+  "text": "The hot spots conjecture for simply connected planar domains. Proves a strict form of Burdzy's simply connected hot spots conjecture. On every smooth bounded simply connected planar domain, each nonzero eigenfunction for the first positive Neumann eigenvalue has no interior critical point, so all global extrema lie on the boundary. Eigenvalue multiplicity is allowed. )"
+ },
+ {
+  "id": "X34",
+  "text": "Scalar curvature and finite-time Ricci-flow singularities. Proves that a smooth Ricci flow on a closed four-manifold extends past any finite time at which scalar curvature remains uniformly bounded. A higher-dimensional counterexample has bounded scalar curvature but unbounded full curvature at its finite maximal time, disproving the unrestricted scalar-curvature extension conjecture."
+ },
+ {
+  "id": "X35",
+  "text": "Reflexive midpoint convexity and diamond distortion. Constructs a real reflexive Banach space with an asymptotically midpoint uniformly convex norm but no equivalent asymptotically uniformly convex norm, extending Baudier's separation to reflexive spaces. In the same space, depth-k countably branching diamonds require distortion at least \\sqrt{1+k/12}, so midpoint uniform convexity does not force uniformly bounded diamond distortion even under reflexivity. )"
+ },
+ {
+  "id": "X36",
+  "text": "Thompson's group F is nonamenable. Proves that Thompson's group F, the group of dyadic piecewise linear homeomorphisms of the interval, is nonamenable, resolving its longstanding amenability problem. )"
+ },
+ {
+  "id": "X37",
+  "text": "QAOA attains the SK optimum in the thermodynamic-first limit. Proves that QAOA approaches the ground-state energy of the Gaussian zero-field Sherrington–Kirkpatrick model when system size tends to infinity before circuit depth. For every accuracy, finite depth and deterministic angles independent of size and disorder achieve the required limiting expected energy per spin. This also yields leading-order optimal expected MaxCut values on large-degree random regular graphs, with size tending to infinity before degree. )"
+ },
+ {
+  "id": "X38",
+  "text": "Counterexamples to Auslander–Reiten, Tachikawa and related homological conjectures. Constructs finite-dimensional algebras over a characteristic-two rational-function field that disprove the Auslander–Reiten and Gorenstein-projective conjectures, and Tachikawa's second conjecture. An associated endomorphism algebra also disproves the classical, generalized and strong Nakayama conjectures, the Auslander–Gorenstein conjecture, and the Wakamatsu tilting conjecture. The counterexamples persist under every extension of the base field. )"
+ },
+ {
+  "id": "X39",
+  "text": "[method], periods and transcendence. Proves Schanuel’s conjecture over ℂ and its p-adic analogue for every prime. In particular, e and π are algebraically independent. The complex case also implies the four exponentials conjecture. The first-order theory of the real exponential field is decidable, answering Tarski’s question. The numbers π, ζ(3), ζ(5), … are algebraically independent, and Zagier’s dimension formula holds for multiple zeta values. The Mumford–Tate conjecture holds for abelian varieties and 1-motives over finitely generated subfields of ℂ. The conjectures of Leopoldt and Gross–Kuz’min hold for every number field and every prime. )"
+ },
+ {
+  "id": "X40",
+  "text": "Diophantine problems. Proves the abc conjecture over every number field and an effective form of Vojta’s truncated height conjecture. For coprime positive integers with a + b = c, the least constant Kε in c ≤ Kε rad(abc)1+ε is computable for rational ε &gt; 0. The papers also prove Lang’s geometric conjecture and strong Bombieri–Lang over finitely generated fields of characteristic zero. On smooth projective curves of genus at least two, the number of rational points is bounded in terms of the genus and the number field alone. A third paper proves effective Zilber–Pink for complex mixed Shimura varieties. )"
+ }
+]

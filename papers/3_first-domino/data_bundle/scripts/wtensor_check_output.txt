@@ -1,0 +1,3 @@
+GL2(F2)^3 elements mapping parity tensor to W: 4 of 216
+W(unit triangle) = 1.5013 (half perimeter = 1.5)
+support-functional value of W (bits): 1.3774 at p = 0.333 0.333 ; 1.5*h(1/3) = 1.3774

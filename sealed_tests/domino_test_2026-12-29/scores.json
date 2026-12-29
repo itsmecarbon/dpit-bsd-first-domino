@@ -1,0 +1,162 @@
+{
+ "X01": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X02": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X03": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X04": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X05": {
+  "score": 0,
+  "reason": "n variables appears in running-time exponent, but the result bounds time in terms of n; it does not identify or bound n through an exponent"
+ },
+ "X06": {
+  "score": 0,
+  "reason": "dimension n enters a critical-exponent inequality for nonlinearity powers, not the growth exponent of a measured count"
+ },
+ "X07": {
+  "score": 0,
+  "reason": "distortion growth in word length d; d is a size parameter, not identified via the exponent"
+ },
+ "X08": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X09": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X10": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X11": {
+  "score": 0,
+  "reason": "exponents (matrix multiplication, logarithmic) are determined, but no counting integer is identified through them"
+ },
+ "X12": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X13": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X14": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X15": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X16": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X17": {
+  "score": 1,
+  "reason": "rank A(K) identified as the order of vanishing of L(A/K,s) at s=1"
+ },
+ "X18": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X19": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X20": {
+  "score": 0,
+  "reason": "dimension n and point count r appear in fixed formulas for Seshadri constants, not via a growth exponent"
+ },
+ "X21": {
+  "score": 0,
+  "reason": "dimension is a fixed setting; growth exponent of nodal measure in lambda is not tied to identifying dimension"
+ },
+ "X22": {
+  "score": 0,
+  "reason": "every dimension is a setting; extremal result, no growth exponent identifying an integer"
+ },
+ "X23": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X24": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X25": {
+  "score": 1,
+  "reason": "rank of E(Q) equals the order of vanishing of L(E,s) at s=1"
+ },
+ "X26": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X27": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X28": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X29": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X30": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X31": {
+  "score": 0,
+  "reason": "polynomial/superpolynomial bounds in variable and facet counts; counts not identified through exponents"
+ },
+ "X32": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X33": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X34": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X35": {
+  "score": 0,
+  "reason": "distortion grows like sqrt(k) in depth k, but k is the input parameter, not identified/bounded via the exponent"
+ },
+ "X36": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X37": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X38": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ },
+ "X39": {
+  "score": 0,
+  "reason": "main statement is Schanuel/transcendence; Zagier dimension formula is a side consequence, not tied to a growth exponent in the main statement"
+ },
+ "X40": {
+  "score": 0,
+  "reason": "no counting integer tied to a growth/decay exponent"
+ }
+}
