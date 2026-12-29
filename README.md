@@ -9,6 +9,8 @@ Between 24 November and 25 December 2026, OpenAI released a run of claimed proof
 - the Riemann hypothesis for elliptic curves and the rank part of Birch–Swinnerton-Dyer (19 Dec);
 - strong BSD (25 Dec).
 
+> **This is not a Lean verification.** OpenAI's main statements pass machine checks in Lean, but Lean confirms only that a formal statement is proved. It gives a reader no argument to follow, and it doesn't check that the manuscript matches the formal proof. This work is the other half: a **human-verifiable, mathematician-friendly** account. It is written in ordinary mathematical prose, step by step, so that a number theorist can check it with pen and paper, and see why the argument works and where it could fail.
+
 These papers read that chain through DPIT (Dimensional Perception–Inference Theory), which reads hidden dimensions from inside, through growth exponents. **No new theorem about BSD or RH is claimed. All theorems and proofs discussed are OpenAI's.**
 
 ## The papers
