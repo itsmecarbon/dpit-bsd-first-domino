@@ -1,0 +1,26 @@
+== 12 Dec release, project-zeros
+Statements.ExtendedRiemannHypothesisProvedB: imports 3707 of 6525 modules
+  P.M64375   in closure: True  steps: 19  [spectral points on placed tensors (structure v412880), NonTree (w219943)]
+  P.M29854   in closure: True  steps: 23  [Strassen degeneration of the triangle tensor (w458088)]
+  P.M00624   in closure: True  steps: 22  [triangle half-perimeter bound (w682330)]
+  P.M91195   in closure: True  steps: 4  [existence by contradiction (w423685)]
+  P.M44547   in closure: True  steps: 3  [explicit use: w569298 := let <c> := w423685.w549186 ...]
+== gln, 29 Dec
+  project-01           M29854.lean vs gln StrassenDegeneration.lean: token ratio 1.000, theorem statements identical: True (6 theorems)
+  project-02           M29854.lean vs gln StrassenDegeneration.lean: token ratio 1.000, theorem statements identical: True (6 theorems)
+  project-03           M29854.lean vs gln StrassenDegeneration.lean: token ratio 1.000, theorem statements identical: True (6 theorems)
+  project-04           M29854.lean vs gln StrassenDegeneration.lean: token ratio 1.000, theorem statements identical: True (6 theorems)
+  project-05           M29854.lean vs gln StrassenDegeneration.lean: token ratio 1.000, theorem statements identical: True (6 theorems)
+  project-06           M29854.lean vs gln StrassenDegeneration.lean: token ratio 1.000, theorem statements identical: True (6 theorems)
+  project-07           M29854.lean vs gln StrassenDegeneration.lean: token ratio 1.000, theorem statements identical: True (6 theorems)
+  project-08           M29854.lean vs gln StrassenDegeneration.lean: token ratio 1.000, theorem statements identical: True (6 theorems)
+  project-09           M29854.lean vs gln StrassenDegeneration.lean: token ratio 1.000, theorem statements identical: True (6 theorems)
+  project-10           M29854.lean vs gln StrassenDegeneration.lean: token ratio 1.000, theorem statements identical: True (6 theorems)
+  project-11           M29854.lean vs gln StrassenDegeneration.lean: token ratio 1.000, theorem statements identical: True (6 theorems)
+  project-12           M29854.lean vs gln StrassenDegeneration.lean: token ratio 1.000, theorem statements identical: True (6 theorems)
+  project-13           M29854.lean vs gln StrassenDegeneration.lean: token ratio 1.000, theorem statements identical: True (6 theorems)
+  project-zeros        M29854.lean vs gln StrassenDegeneration.lean: token ratio 0.633, theorem statements identical: True (6 theorems)
+  project-zilber-pink  M29854.lean vs gln StrassenDegeneration.lean: token ratio 0.633, theorem statements identical: True (6 theorems)
+  AbcConjecture/Foundations/Models/Tensor.lean: contains "def NonTree": True
+  AbcConjecture/Foundations/DiagonalArgument.lean: contains "theorem noRingIdentity": True
+  AbcConjecture/Foundations/Spectral/Plane.lean: contains "theorem NonTree.plane": True
