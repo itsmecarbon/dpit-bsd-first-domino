@@ -38,7 +38,7 @@ The predictions were sealed **before** the material they predict was read. The s
 | Folder | What was sealed | Outcome |
 |---|---|---|
 | [`sealed_tests/millennium_prediction_2026-12-29`](sealed_tests/millennium_prediction_2026-12-29) | Prediction P1′ about where OpenAI's RH proof decides | **Supported** (refined to half a log unit) |
-| [`sealed_tests/domino_test_2026-12-29`](sealed_tests/domino_test_2026-12-29) | A pre-registered blind test of whether the DPIT signature runs through the domino chain | Strict chain 2/5 vs controls 0/30, Fisher p = 0.017 (passes). Late phase p = 0.058 (does not pass). Both hits are the BSD families, so this is **not** evidence that "DPIT runs through the whole chain" |
+| [`sealed_tests/domino_test_2026-12-29`](sealed_tests/domino_test_2026-12-29) | A pre-registered blind test of whether the DPIT signature runs through the domino chain | Strict chain 2/5 vs controls 0/30, Fisher p = 0.017 (passes). Late phase p = 0.058 (does not pass). The two hits are the two BSD families: OpenAI 386 (the rank part) and **387 (strong BSD)**. In both, the signature is the BSD statement itself. This is **not** evidence that "DPIT runs through the whole chain" |
 
 To check a seal:
 
