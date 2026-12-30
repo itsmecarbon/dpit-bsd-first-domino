@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><title>The Tensor Step Inside the Langlands Release, Checked Without Lean (DPIT note v1)</title><style>
+@page { size: A4; margin: 20mm 19mm 20mm 19mm;
+  @bottom-center { content: counter(page); font: 8.5pt 'Segoe UI', sans-serif; color: #8a929c; }
+  @top-right { content: "The tensor step inside the Langlands release, checked without Lean · note v1"; font: 7.5pt 'Segoe UI', sans-serif; color: #a3aab3; } }
+@page :first { @top-right { content: none; } }
+:root { --ink:#1f2328; --ink2:#5b6470; --accent:#1757ac; --rule:#d9dde2; --tint:#f3f6fa; }
+html { font-family: 'Cambria', 'Georgia', serif; font-size: 10.4pt; line-height: 1.5; color: var(--ink); }
+body { margin: 0; hyphens: auto; text-align: justify; text-rendering: optimizeLegibility; }
+h1, h2, h3, .kicker, .subtitle, .author, figcaption, th { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; text-align: left; }
+.titleblock { text-align: center; margin: 6mm 0 7mm; padding-bottom: 6mm; border-bottom: 1.5px solid var(--ink); }
+.kicker { font-size: 7.8pt; letter-spacing: .14em; text-transform: uppercase; color: #b4501c; margin: 0 0 4mm; text-align: center; }
+h1 { font-size: 25pt; line-height: 1.12; font-weight: 600; letter-spacing: -.01em; margin: 0 0 3mm; text-align: center; }
+.subtitle { font-size: 11.5pt; color: var(--ink2); font-weight: 400; line-height: 1.4; margin: 0 auto 4mm; max-width: 150mm; text-align: center; }
+.author { font-size: 9.5pt; color: var(--ink); margin: 0; text-align: center; }
+h2 { font-size: 13.5pt; font-weight: 600; color: var(--ink); margin: 7mm 0 2.5mm; padding-top: 2mm; border-top: 1px solid var(--rule); break-after: avoid; }
+h3 { font-size: 10.8pt; font-weight: 600; color: var(--accent); margin: 5mm 0 1.5mm; break-after: avoid; }
+p { margin: 0 0 2.4mm; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 2.6mm; padding-left: 5.5mm; } li { margin: 0 0 .9mm; }
+li > ul { margin-top: .8mm; }
+strong { font-weight: 700; }
+code { font-family: 'Cascadia Mono', Consolas, monospace; font-size: 8.6pt; background: #eef1f4; padding: 0 1.2mm; border-radius: 2px; }
+.abstract { background: var(--tint); border-left: 3px solid var(--accent); padding: 3.5mm 5mm 2mm; margin: 0 0 4mm; font-size: 9.6pt; line-height: 1.45; }
+.claims { margin: 0 0 4mm; font-size: 9.6pt; } .claims table { margin-top: 2mm; }
+.eq { font-family: 'Cambria Math', 'Cambria', serif; font-size: 11.6pt; text-align: center; margin: 3mm 0 3.5mm; padding: 2.5mm; background: var(--tint); border-radius: 3px; }
+table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 8.5pt; line-height: 1.35; text-align: left; } tr { break-inside: avoid; } thead { display: table-header-group; }
+thead th { background: #e8edf3; color: var(--ink); font-weight: 600; font-size: 8.1pt; padding: 1.6mm 2mm; border-bottom: 1.2px solid #9aa4b0; vertical-align: bottom; }
+td { padding: 1.4mm 2mm; border-bottom: .6px solid var(--rule); vertical-align: top; }
+tbody tr:nth-child(even) td { background: #fafbfc; }
+figure { margin: 4mm 0 5mm; break-inside: avoid; }
+figure img { width: 92%; display: block; margin: 0 auto; }
+figcaption { font-size: 8.4pt; line-height: 1.4; color: var(--ink2); margin-top: 1.5mm; padding-top: 1.5mm; border-top: .6px solid var(--rule); }
+figcaption b { color: var(--ink); }
+hr { border: 0; border-top: 1.5px solid var(--ink); margin: 7mm 0 2mm; }
+.refs ol { font-size: 8.5pt; line-height: 1.4; padding-left: 6mm; } .refs li { margin-bottom: .5mm; text-align: left; }
+</style></head><body><div class="titleblock">
+<p class="kicker">DPIT (Dimensional Perception–Inference Theory) · Note · 30 December 2026 · Version 1</p>
+<h1>The Tensor Step Inside the Langlands Release, Checked Without Lean: A Pre-registered Check of the Flat-Existence Proof Beneath OpenAI's Extended Riemann Hypothesis and Birch–Swinnerton-Dyer Claims</h1>
+<p class="subtitle">Four steps of the 24 November 2026 tensor paper on which the whole chain rests, checked step by step in the written proof, without Lean, by AI agents, after the question, the file and the decision rule were sealed</p>
+<p class="author">Ajay Andrews · Independent researcher, India · ORCID 0009-0005-6387-8894 · ajayandrews@carbonailabs.in</p>
+</div>
+<div class="abstract">
+<p><strong>Abstract.</strong> OpenAI's claimed proofs of the extended Riemann hypothesis (11 Dec 2026), the Riemann hypothesis for elliptic curves and the rank part of the Birch and Swinnerton-Dyer conjecture (19 Dec 2026) all depend on one object: a Euclidean spectral functional on tensors, whose existence follows from the existence of spectral flats, Theorem 1.2 of the 24 November paper "Euclidean geometry in the asymptotic spectrum of tensors" [Geom]. That theorem is proved by contradiction. An earlier statement-by-statement check [FD] could not follow four steps of the proof: Theorem 9.2, Proposition 9.3, Lemma 10.5, and the closing argument of Theorem 10.1. We sealed and timestamped the question, the exact file (by SHA-256), a fixed decision rule and a commitment to publish any outcome before checking those steps. We made no prediction. Three independent checks then covered 91 steps across pp. 33–54. <strong>No Error and no Gap was found</strong>: 84 steps hold, and 7 were not checked, for stated reasons. The result is conditional on parts of [Geom] outside the check, which we list. The same existence proof is carried, token for token, in the anonymous Lean release claiming Langlands reciprocity for GL<sub>n</sub> [GLN]; whether its Langlands theorem uses it is not yet known. It is a confirmation made by AI agents, not a verification: no human has checked it. The sealed files, all 91 verdicts and every test script are published so that anyone can audit them.</p>
+</div>
+<div class="claims">
+<p><strong>AI disclosure.</strong> The checks were carried out on 30 December 2026 by three AI agents (Claude, Anthropic), one per block, working under the author's direction after the pre-registration was sealed. The author chose the steps, wrote the pre-registration and the decision rule, and decided to publish. No human referee has checked this note. All theorems and proofs discussed are OpenAI's. Nothing here proves or disproves RH or BSD.</p>
+</div>
+<h2>1. Why these four steps</h2>
+<p>The chain mapped in [FD] runs: [BSD] uses RH for elliptic curves [RHE]; [RHE] uses the extended Riemann hypothesis [ERH, Thm 1.1]; the decisive estimate of [ERH] is [ACH] Theorem A.1; and Theorem A.1 needs a functional H whose values on placed tensors are Euclidean, which [Geom] obtains from flats in every dimension (Thm 6.1) once flats are shown to exist (Thm 1.2). H is never written down. The flats are obtained by contradiction: assume a largest flat dimension, route information under a maximal flat (Thm 9.2), and show that tensors of a certain kind then have cheap approximations at logarithmic width (Thm 10.1), which is impossible.</p>
+<p>Earlier checks [FD, §4] followed most of [Geom] but marked Theorem 9.2, Proposition 9.3 and Lemma 10.5 "not checked" and Theorem 10.1 "checked with gap". Every claim in the chain that rests on H rests on these steps. The same file is carried, token for token, in two public Lean releases [AAC, GLN], where machine checkers accept the existence statement [FD, §6]; this note checks the written proof itself, without Lean.</p>
+<h2>2. The pre-registration</h2>
+<p>Before any of the checks began, the author wrote a pre-registration fixing:</p>
+<ul>
+<li><strong>The question.</strong> Do Thm 9.2 with Prop 9.3 (Block A, pp. 33–38), Prop 10.4 with Lemma 10.5 (Block B, pp. 50–53), and the closing argument and induction (10.2) of Thm 10.1 (Block C, pp. 47, 53–54) hold as written?</li>
+<li><strong>The file.</strong> [Geom] as served from github.com/openai/math at repository head 0364b3e06d1c on 30 December 2026: 861,799 bytes, SHA-256 <code>7800f8d812fefb03a080baf10662fa905cb932aaa3da94c8897eb8477fc385e5</code>.</li>
+<li><strong>The decision rule.</strong> For each step, exactly one verdict. <em>Error</em>: a step is false, shown by a counterexample, a computation or a contradiction from the paper's own definitions. <em>Gap</em>: a step is not justified as written, but no counterexample is known. <em>Holds</em>: every step was followed. <em>Not checked</em>: the reason is stated. An Error or Gap would be reported only after a second, adversarial pass failed to repair it.</li>
+<li><strong>No prediction.</strong> The author made none.</li>
+<li><strong>Commitment.</strong> The outcome is published whatever it is, and the [Geom] authors are told of any Error or Gap before any public claim.</li>
+</ul>
+<p>The pre-registration and the file hash were written into a manifest (<code>PREREGISTRATION.md</code> SHA-256 <code>4a31cffd…aeb35e</code>), and the manifest was timestamped with OpenTimestamps; the proof is published with this note.</p>
+<h2>3. Method</h2>
+<p>One agent was assigned to each block. Each rendered the PDF pages to read the formulas, broke the proofs into numbered steps, gave each step one verdict under the rule, and tested every inequality and constant it could with short Python scripts on a laptop CPU. Each was told to try to repair any candidate problem from the paper and standard mathematics before reporting it, and not to consult anyone else's opinion of the paper. Block A followed the proof of Thm 9.2 to its end on p. 46, including Lemmas 9.4 and 9.5. Block C took Prop 10.4 and Lemma 10.5 as given (Block B checks them) and checked that their hypotheses are met when they are applied.</p>
+<h2>4. Results</h2>
+<p><strong>Table 1. Verdicts.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Items</th>
+<th>Steps</th>
+<th>Holds</th>
+<th>Gap</th>
+<th>Error</th>
+<th>Not checked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Prop 9.3 (adaptive probing); Thm 9.2 (routing under a maximal flat), with Lemmas 9.4–9.5; pp. 33–46</td>
+<td>35</td>
+<td>32</td>
+<td>0</td>
+<td>0</td>
+<td>3: the word-RAM and gate-count claims of Def 9.1, items 2–3</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Pruning step (10.1); Prop 10.4 (packing wide records); Lemma 10.5 (shorter calls); pp. 50–53</td>
+<td>33</td>
+<td>33</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Thm 10.1 (approximation at logarithmic width): structure, closing argument, induction (10.2); pp. 47, 53–54</td>
+<td>23</td>
+<td>19</td>
+<td>0</td>
+<td>0</td>
+<td>4: the parts covered by Blocks A and B, and the size construction of Lemma 10.3</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Total</strong></td>
+<td><strong>91</strong></td>
+<td><strong>84</strong></td>
+<td><strong>0</strong></td>
+<td><strong>0</strong></td>
+<td><strong>7</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Since no Error or Gap was found, the adversarial second pass was not triggered.</p>
+<p><strong>Block A.</strong> The potential-function accounting of Prop 9.3, its stock inequality and cap, the Lipschitz and derivative identities, the use of Strassen duality (Lemma 2.2) to turn a failed local test into an exact cheaper identity, the replacement rounds and the stopping bounds all hold. The final budget comes out at about 6, inside the claimed 10. In Thm 9.2, the subdivision and colouring of Lemma 9.4, the local flattening of Lemma 9.5, the score (9.3), the excess estimates, the chain counting and the probe-versus-fee comparison that gives (9.2) all hold. Five candidate problems were repaired from the paper itself: a contradiction applied along a subsequence (covered by the paper's "along every subsequence" hypotheses), supply wires of large constant width (allowed by Prop 9.3), d-dependent constants in Lemma 9.4 (allowed), a probe-fee condition that needs very large W when p is near 1 (about W ≈ 1000 at p = 1.05; only existence is claimed), and the dependence of Lemma 9.5 on Part I (listed in §5).</p>
+<p><strong>Block B.</strong> The constant c* = 22T<sup>−p</sup> of Lemma 10.5 holds with a factor-2 margin: the sharp value from (10.1) is 11T<sup>−p</sup>. The term 7c*T<sup>v</sup>Y<sup>1−b</sup> equals 154·T<sup>v−pb</sup> and tends to 0 uniformly, and the order of choices (u, p, ε, W) is consistent. The weighted slot count is at most εn. The bookkeeping of Prop 10.4 holds; one unstated step (that the infimum over B &gt; 1 equals r<sub>∞</sub>) follows from the monotonicity of r proved on p. 49.</p>
+<p><strong>Block C.</strong> The induction (10.2) closes uniformly for large h, with a threshold independent of D<sub>cost</sub>, and its base cases are covered: the narrow-width range by slicing, small h by exact networks, and control calls longer than h by the r′ estimate rather than the induction hypothesis. The gap comparison L(h)<sup>2</sup> − L(h′)<sup>2</sup> ≥ (2 − o(1)) log h holds; the argument needs C<sub>gap</sub> &gt; 1/2, and the paper's C<sub>gap</sub> &gt; 3 is a wide margin. Treating each batch of calls as one gate, which Lemma 8.2 allows, is essential to the gap bound. The closing condition e<sub>0</sub> &lt; (r<sub>*</sub> + b<sub>0</sub> − 1)t is exactly sharp, and it holds. Two notational slips (log h written for log h′; "A + o(1)" for A − O(1/log h′)) do not affect the result.</p>
+<p><strong>Numerical tests.</strong> Every test passed. Among them: 200,000 random cases of the Bregman inequality on p. 46; 8,136 random instances of the derivation of (10.1), with worst chunk ratio 10.97 against the bound 22; the per-slot allowance ratio converging to T<sup>v</sup>Y<sup>1−b</sup>; (L(h)<sup>2</sup> − L(h′)<sup>2</sup>)/log h running from 2.10 to 2.001; the list-length recursion of Lemma 9.4 in exact integer arithmetic; and an explicit construction of u for r<sub>*</sub> from 1 down to 0.01 in the closing argument. Tests confirm consistency; they do not prove the limit and existence claims.</p>
+<h2>5. What the result rests on</h2>
+<p>The check is conditional on parts of [Geom] it did not cover: Part I's Theorem 4.3 (CAT(0) curvature) and Theorem 4.1, which [Geom] credits to an unreleased preprint by "Claude (Anthropic)"; the cube exclusion of §7, used by Lemma 9.5; the word-RAM and gate-count claims of Definition 9.1; and the four sketch-level constructions of Part III (Lemma 13.3, Proposition 14.1, Lemma 16.1, §16.3). If any of them fails, so does the chain. Of these, Theorem 4.1 is the one input of the existence proof whose source cannot yet be read at all. One reading should be confirmed by a human on the printed page: the slot-pair cost in (9.1) and (10.1) is read as t<sup>p</sup>, which the wording on p. 32, the definition of P<sub>core</sub> and the value of c* all support.</p>
+<h2>6. What this note claims</h2>
+<p>Claimed: the four steps of [Geom] that earlier checks could not follow were checked under a sealed pre-registration, and no Error or Gap was found in 91 steps, at the paper's level of detail, conditional on the parts listed in §5. Not claimed: that [Geom], or any result built on it, is verified or correct; that RH or BSD is proved; any part of OpenAI's proofs. This is one AI pass per block, and no human mathematician has checked it. Experts who find a step that does not hold are asked to say so; the verdict table gives the page and step for each.</p>
+<p><strong>Data availability.</strong> Published with this note: the pre-registration, its manifest and OpenTimestamps proof, the three block reports with every step verdict, the test scripts and their outputs, and a one-page result.</p>
+<hr>
+
+<div class="refs">
+<p><strong>References</strong></p>
+<ol>
+<li>[Geom] OpenAI, Euclidean geometry in the asymptotic spectrum of tensors, OpenAI Math Release preprint, 24 Nov 2026; github.com/openai/math.</li>
+<li>[ACH] OpenAI, Adelic comparison for tensors and Hodge filtrations, OpenAI Math Release preprint, 11 Dec 2026.</li>
+<li>[ERH] OpenAI, The extended Riemann hypothesis for Dedekind zeta functions, OpenAI Math Release preprint, 11 Dec 2026.</li>
+<li>[RHE] OpenAI, The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers, OpenAI Math Release preprint, 19 Dec 2026.</li>
+<li>[BSD] OpenAI, On the Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ, OpenAI Math Release preprint, 19 Dec 2026.</li>
+<li>[FD] A. Andrews, DPIT and the First Domino: one tensor theorem beneath OpenAI's claims on two Millennium Prize Problems, preprint v3, 30 Dec 2026, doi:10.5281/zenodo.25736959.</li>
+<li>[AAC] L. Alpöge, Anonymous, Claude, Lean proofs of 41 statements in arithmetic geometry and number theory, released 12 Dec 2026; github.com/AndrewVSutherland/alpoge-anon-claude.</li>
+<li>[GLN] constantterm (anonymous), gln: Langlands reciprocity for GL<sub>n</sub> over number fields and related results, github.com/constantterm/gln (29 Dec 2026).</li>
+<li>[Str] V. Strassen, Degeneration and complexity of bilinear maps: some asymptotic spectra, J. reine angew. Math. 413 (1991).</li>
+</ol>
+</div></body></html>

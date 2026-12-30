@@ -1,7 +1,7 @@
 # DPIT on BSD and the domino chain: three preprints, sealed tests and check reports
 
 Ajay Andrews, Carbon AI Labs (independent researcher, India). ORCID [0009-0005-6387-8894](https://orcid.org/0009-0005-6387-8894).
-Three preprints, all v1, published 29 December 2026.
+Three preprints (29–30 December 2026) and a companion note (30 December 2026).
 
 Between 24 November and 25 December 2026, OpenAI released a run of claimed proofs that fell one after another like dominoes:
 - a Euclidean geometry of tensors (24 Nov);
@@ -19,7 +19,8 @@ These papers read that chain through DPIT (Dimensional Perception–Inference Th
 |---|---|---|---|
 | 1 | **Reading the Rank**: a human-checkable account of the reduction in OpenAI's proof of the BSD rank inequality | [10.5281/zenodo.25731856](https://doi.org/10.5281/zenodo.25731856) · [alphaXiv](https://www.alphaxiv.org/abs/2612.bsd-rank-proof-human-checkable) | [`papers/1_reading-the-rank`](papers/1_reading-the-rank) |
 | 2 | **One Log Unit**: log factors as marks of a marginal dimension, from SAT to Birch–Swinnerton-Dyer | [10.5281/zenodo.25735125](https://doi.org/10.5281/zenodo.25735125) · [alphaXiv](https://www.alphaxiv.org/abs/2612.log-factors-marginal-dimension-sat-bsd) | [`papers/2_one-log-unit`](papers/2_one-log-unit) |
-| 3 | **DPIT and the First Domino**: one tensor theorem beneath OpenAI's claims on two Millennium Prize Problems. **v2, 30 Dec 2026**: adds the first domino in two Lean releases | v2: [10.5281/zenodo.25767121](https://doi.org/10.5281/zenodo.25767121) · all versions: [10.5281/zenodo.25736959](https://doi.org/10.5281/zenodo.25736959) · v1: [10.5281/zenodo.25736960](https://doi.org/10.5281/zenodo.25736960) · [alphaXiv](https://www.alphaxiv.org/abs/2612.dpit-tensor-theorem-riemann-bsd) | [`papers/3_first-domino`](papers/3_first-domino) |
+| 3 | **DPIT and the First Domino**: one tensor theorem beneath OpenAI's claims on two Millennium Prize Problems. **v3, 30 Dec 2026**: adds §7, the pre-registered check of paper 4. v2 added the first domino in two Lean releases | v3: [10.5281/zenodo.25776567](https://doi.org/10.5281/zenodo.25776567) · v2: [10.5281/zenodo.25767121](https://doi.org/10.5281/zenodo.25767121) · all versions: [10.5281/zenodo.25736959](https://doi.org/10.5281/zenodo.25736959) · v1: [10.5281/zenodo.25736960](https://doi.org/10.5281/zenodo.25736960) · [alphaXiv](https://www.alphaxiv.org/abs/2612.dpit-tensor-theorem-riemann-bsd) | [`papers/3_first-domino`](papers/3_first-domino) |
+| 4 | **The Tensor Step Inside the Langlands Release, Checked Without Lean**: a pre-registered check of the flat-existence proof beneath OpenAI's extended Riemann hypothesis and Birch–Swinnerton-Dyer claims (note, 30 Dec 2026) | [10.5281/zenodo.25776475](https://doi.org/10.5281/zenodo.25776475) · all versions: [10.5281/zenodo.25776474](https://doi.org/10.5281/zenodo.25776474) | [`papers/4_flat-existence-check`](papers/4_flat-existence-check) |
 
 Each folder holds the PDF, the Markdown source, the HTML and the build script.
 
@@ -30,7 +31,10 @@ Each folder holds the PDF, the Markdown source, the HTML and the build script.
 3. **The First Domino.** This paper reports three results.
    - **A sealed prediction, confirmed.** Before the RH proof was read, a prediction from the log-resolution principle was sealed and OpenTimestamped. Five blind checks then located the deciding step on p. 81, and both parts of the prediction held (the deciding growth is √(log m)).
    - **A statement-by-statement map of about 1,200 statements** (RH paper 221, BSD rank paper 774, plus the foundation preprints). Every link rests on one object, a Euclidean spectral functional on tensors, whose existence is proved by contradiction. The four steps of that proof that could not be checked are named for experts.
+   - **New in v3: the four steps, checked.** See paper 4.
    - **New in v2: the first domino in machine-checked form.** The extended-RH proof in the Alpöge–Anonymous–Claude Lean release (12 Dec 2026) imports a Euclidean flat on the plane, i.e. a spectral point on placed tensors with d(p,q) = dist(p,q). The release proves the flat exists by a diagonal contradiction, and the theorem is used by name three imports below the proof; there is no `sorry` and no `axiom`. The anonymous [constantterm/gln](https://github.com/constantterm/gln) release (29 Dec) carries the same file, token for token, under readable names (`NonTree`, `noRingIdentity`). See the comparison below.
+
+4. **The Tensor Step Inside the Langlands Release, Checked Without Lean.** Before checking, the question, the exact file of OpenAI's 24 November tensor paper (SHA-256), a decision rule (Error / Gap / Holds / Not checked) and a publish-either-way commitment were sealed and OpenTimestamped; no prediction was made. Three AI agents then checked the four steps that the first checks could not follow (Thm 9.2, Prop 9.3, Lemma 10.5, the closing of Thm 10.1): 91 steps, 84 hold, 7 not checked, **no Error and no Gap**, conditional on parts of the paper listed in the note. The same existence proof is carried token for token in the gln Langlands release; whether gln's Langlands theorem uses it is not yet known. Not refereed; a confirmation, not a verification. Seal and verdicts: [`papers/4_flat-existence-check/data_bundle`](papers/4_flat-existence-check/data_bundle).
 
 ## Lean route and human-readable route, side by side (First Domino v2, Table 5)
 
@@ -40,7 +44,7 @@ Neither route is this project's own proof; the theorems belong to their authors.
 |---|---|---|
 | How it is checked | AI agents read every written step and record it; no human referee yet | Lean's kernel checks every step; independent checkers pass for the 12 Dec release, and gln's checks are under way |
 | The Euclidean functional, or flat | Never written down; existence claimed in the 24 Nov paper | Written down as `Flat`: a spectral point on ℝ² with d = dist, plus the mean-width functional |
-| Existence | By contradiction; four steps not followed | By contradiction (`noRingIdentity`); no `sorry`, no `axiom` |
+| Existence | By contradiction; four steps not followed in the first checks, then checked under a pre-registration (paper 4): no Error, no Gap | By contradiction (`noRingIdentity`); no `sorry`, no `axiom` |
 | Three points | Unit triangle at 1.5 bits, recomputed numerically | Price ≤ half the perimeter, proved |
 | Use in the extended RH | Thm 4.2 rests on it | Imported; used by name three steps below the proof |
 | What a reader gets | Why each step works, where it could fail, and what falls if it does | Certainty that the formal statement holds; little explanation |

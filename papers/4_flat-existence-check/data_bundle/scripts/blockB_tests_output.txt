@@ -1,0 +1,60 @@
+=== T1: derivation of (10.1) from (9.1) + pruning condition (random instances) ===
+accepted+retained instances: 8136, violations of (10.1): 0
+
+=== T2: transport count <= c* n with c* = 22 T^-p (worst case and random) ===
+max observed chunks / (T^-p n) = 10.9726  (paper bound 22; analytic bound 11 + o(1))
+
+=== T3: per-slot allowance ratio  w'(h')^{u(a')} / (w h^{u(a)})  ->  T^v Y^{1-b} ===
+a=1.2 W=3 p=1.5: ratio/target at h=2^10,16,24,40,60: 1.0208, 1.0109, 1.0067, 1.0038, 1.0024
+a=1.2 W=5 p=1.2: ratio/target at h=2^10,16,24,40,60: 1.0000, 1.0000, 1.0000, 1.0000, 1.0000
+a=2.0 W=3 p=1.5: ratio/target at h=2^10,16,24,40,60: 1.0232, 1.0128, 1.0080, 1.0046, 1.0030
+a=2.0 W=5 p=1.2: ratio/target at h=2^10,16,24,40,60: 1.2101, 1.1040, 1.0620, 1.0342, 1.0220
+a=3.5 W=3 p=1.5: ratio/target at h=2^10,16,24,40,60: 1.0696, 1.0416, 1.0270, 1.0159, 1.0105
+a=3.5 W=5 p=1.2: ratio/target at h=2^10,16,24,40,60: 1.2700, 1.1608, 1.1030, 1.0597, 1.0391
+
+=== T4: 7 c* T^v Y^{1-b} = 154 T^{v-pb}; smallest W making it <= eps ===
+min(v-pb)=  0.5, eps= 0.25: W >= 19  (check: 0.2127 <= 0.25)
+min(v-pb)=  0.5, eps= 0.05: W >= 24  (check: 0.0376 <= 0.05)
+min(v-pb)=  0.5, eps= 0.01: W >= 28  (check: 0.009399 <= 0.01)
+min(v-pb)=  0.1, eps= 0.25: W >= 93  (check: 0.2443 <= 0.25)
+min(v-pb)=  0.1, eps= 0.05: W >= 116  (check: 0.04961 <= 0.05)
+min(v-pb)=  0.1, eps= 0.01: W >= 140  (check: 0.009399 <= 0.01)
+min(v-pb)= 0.02, eps= 0.25: W >= 464  (check: 0.2477 <= 0.25)
+min(v-pb)= 0.02, eps= 0.05: W >= 580  (check: 0.04961 <= 0.05)
+min(v-pb)= 0.02, eps= 0.01: W >= 696  (check: 0.009935 <= 0.01)
+test u: min(v-b)=0.2243, max b=0.5429, p=1.2065 gives min(v-pb)=0.2234 > 0
+
+=== T5: batching / compaction bookkeeping in Lemma 10.5 ===
+c*=176.0 K=64 sg=360449: positions=385867840 vs 3c*n=553648128; batches=6029185 vs modules/2=8650752; installed slots/(c* n)=6.0000
+needed: 2*theta*Cslots + K/n <= c*  -> 22.00006103515625 <= 176.0
+
+=== T6: Prop 10.4 exponent algebra and list growth ===
+a=1.5 r(a)=0.5 rB=0.3: bound r* <= 0.6667
+a=1.5 r(a)=0.9 rB=0.1: bound r* <= 0.9333
+a=2 r(a)=0.5 rB=0.3: bound r* <= 0.8000
+a=2 r(a)=0.9 rB=0.1: bound r* <= 0.9500
+a=4 r(a)=0.5 rB=0.3: bound r* <= 1.0500
+a=4 r(a)=0.9 rB=0.1: bound r* <= 0.9750
+a=2 B=2 h=100: k0=10, P=128, passes=10, multiplicative growth=3.247, additive/n=2^(23.5-100)
+a=2 B=2 h=400: k0=20, P=512, passes=20, multiplicative growth=1.01, additive/n=2^(44.3-400)
+a=2 B=2 h=1600: k0=40, P=2048, passes=40, multiplicative growth=1, additive/n=2^(85.3-1600)
+a=2 B=2 h=6400: k0=80, P=8192, passes=80, multiplicative growth=1, additive/n=2^(166.3-6400)
+a=2 B=3 h=100: k0=10, P=16384, passes=10, multiplicative growth=2.016e+12, additive/n=2^(27.4-100)
+a=2 B=3 h=400: k0=20, P=262144, passes=20, multiplicative growth=86.74, additive/n=2^(44.6-400)
+a=2 B=3 h=1600: k0=40, P=4194304, passes=40, multiplicative growth=1, additive/n=2^(85.3-1600)
+a=2 B=3 h=6400: k0=80, P=67108864, passes=80, multiplicative growth=1, additive/n=2^(166.3-6400)
+a=3 B=2 h=100: k0=4, P=128, passes=25, multiplicative growth=7.179e+23, additive/n=2^(15.8-100)
+a=3 B=2 h=400: k0=7, P=512, passes=58, multiplicative growth=3.469e+40, additive/n=2^(22.2-400)
+a=3 B=2 h=1600: k0=11, P=2048, passes=146, multiplicative growth=8.92e+43, additive/n=2^(30.2-1600)
+a=3 B=2 h=6400: k0=18, P=8192, passes=356, multiplicative growth=5.722e+04, additive/n=2^(44.5-6400)
+
+=== T7: Lemma 10.3 constant used by Prop 10.4: log2(1+z+1/h) <= 2 log2(e)/h < 3/h for z<=1/h ===
+holds for h = 2..99999: True ; 2*log2(e) = 2.8853900817779268
+
+=== T8: pruning arithmetic: price of discarded term < 2Nc - nw/M; o(nw) of the sum term ===
+kappa=0.1 h=2^8: nh*log(h)^2/(nw) = 3.676e+01
+kappa=0.1 h=2^16: nh*log(h)^2/(nw) = 8.445e+01
+kappa=0.1 h=2^32: nh*log(h)^2/(nw) = 1.114e+02
+kappa=0.5 h=2^8: nh*log(h)^2/(nw) = 4.000e+00
+kappa=0.5 h=2^16: nh*log(h)^2/(nw) = 1.000e+00
+kappa=0.5 h=2^32: nh*log(h)^2/(nw) = 1.562e-02
