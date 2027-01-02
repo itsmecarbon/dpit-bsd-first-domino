@@ -1,6 +1,6 @@
 # How the tensor step reaches Langlands reciprocity: a readable map
 
-Ajay Andrews, Carbon AI Labs (independent researcher, India) · ORCID [0009-0005-6387-8894](https://orcid.org/0009-0005-6387-8894) · 2 January 2027 · version 1 · DOI [10.5281/zenodo.25884937](https://doi.org/10.5281/zenodo.25884937) · [PDF](LanglandsTensorMap_v1.pdf)
+Ajay Andrews, Carbon AI Labs (independent researcher, India) · ORCID [0009-0005-6387-8894](https://orcid.org/0009-0005-6387-8894) · 2 January 2027 · version 1 · DOI [10.5281/zenodo.25884937](https://doi.org/10.5281/zenodo.25884937) · [PDF](LanglandsTensorMap_v1.pdf) · [alphaXiv](https://www.alphaxiv.org/abs/2701.tensor-step-langlands-reciprocity)
 
 ## In plain words
 
