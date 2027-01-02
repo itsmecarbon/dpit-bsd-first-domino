@@ -1,0 +1,32 @@
+{
+ "sha256_ok": true,
+ "bytes_ok": true,
+ "truncated_or_partial": false,
+ "runtime_min": 21.2,
+ "n_exprs": 1691763039,
+ "n_names": 20514151,
+ "soundness": {
+  "check1_forward_child_refs": 0,
+  "check1_forward_child_refs_later_tainted": 0,
+  "check2_const_before_decl_total": 61360,
+  "check2_forward_refs_outside_own_group": 0,
+  "check2_those_that_ended_tainted": [],
+  "check2_count_tainted": 0
+ },
+ "primary": {
+  "Results.galois_to_automorphic": [
+   "G5 second copy: non-tree functional exists (AbcAndZeta)",
+   "G6 third copy: crossing not built (PlanarCrossing)",
+   "G7 third copy, characteristic p (HardFields)"
+  ],
+  "Results.automorphic_to_galois": [
+   "G5 second copy: non-tree functional exists (AbcAndZeta)",
+   "G6 third copy: crossing not built (PlanarCrossing)",
+   "G7 third copy, characteristic p (HardFields)"
+  ]
+ },
+ "negative_control": {
+  "Nat.add": []
+ }
+}
+exit 0

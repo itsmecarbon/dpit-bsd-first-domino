@@ -1,0 +1,9 @@
+v3:
+MASK CHECK declarations 16690 marked per source [10848, 9220, 4837, 9069, 9024, 338, 12956, 4119] wrong marks 0
+missing per source [0, 0, 0, 0, 0, 0, 0, 0] extra per source [0, 0, 0, 0, 0, 0, 0, 0]
+v2 (and v1, same rule):
+MASK CHECK declarations 16690 marked per source [10848, 9220, 4837, 9069, 9024, 338, 12956, 4119] wrong marks 30140
+missing per source [2393, 5729, 82, 9066, 9021, 17, 3813, 19] extra per source [0, 0, 0, 0, 0, 0, 0, 0]
+path pass:
+done 1500000 1387684 1008546 sha_ok False {'Nat.add': 209, 'List.map': 457, 'Subtype': 2080} 0.1 min
+declarations 11428 expected 11428 entries 34284 wrong 0
